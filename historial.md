@@ -8,3 +8,4 @@
 | 2026-12-12 | Curiosidad/historia: el tenis de mesa que no conociste (cambios de reglas 2000–2002) | 2026-12/historia-cambios-reglas-2000-2002-historia.jpg | 18130605373995114 |
 | 2026-12-13 | Motivación de verano: «Verano con paleta» (4 formas de seguir jugando sin taller) | 2026-12/verano-con-paleta-historia.jpg | 18017742551763407 |
 | 2026-12-14 | Técnica: juego de pies — «Llega a la bola con los pies» (paso lateral, posición de espera, volver a la base) | 2026-12/tecnica-juego-de-pies-paso-lateral-historia.jpg | 18157606096545719 |
+| 2026-12-15 | Reglamento: «3 mitos del reglamento» (saque cruzado solo en dobles, mano de la paleta, borde vs. costado) | 2026-12/reglamento-3-mitos-historia.jpg | 18198514636403296 |
