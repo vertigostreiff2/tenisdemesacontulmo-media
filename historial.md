@@ -9,3 +9,4 @@
 | 2026-12-13 | Motivación de verano: «Verano con paleta» (4 formas de seguir jugando sin taller) | 2026-12/verano-con-paleta-historia.jpg | 18017742551763407 |
 | 2026-12-14 | Técnica: juego de pies — «Llega a la bola con los pies» (paso lateral, posición de espera, volver a la base) | 2026-12/tecnica-juego-de-pies-paso-lateral-historia.jpg | 18157606096545719 |
 | 2026-12-15 | Reglamento: «3 mitos del reglamento» (saque cruzado solo en dobles, mano de la paleta, borde vs. costado) | 2026-12/reglamento-3-mitos-historia.jpg | 18198514636403296 |
+| 2026-12-16 | Táctica avanzada: «Abre el ángulo, ataca el lado libre» (diagonal abierta, esperar la bola cruzada, contrapié) | 2026-12/tactica-abrir-angulo-lado-libre-v4-historia.jpg | 18135125098831931 |
