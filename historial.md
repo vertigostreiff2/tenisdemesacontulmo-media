@@ -10,3 +10,4 @@
 | 2026-12-14 | Técnica: juego de pies — «Llega a la bola con los pies» (paso lateral, posición de espera, volver a la base) | 2026-12/tecnica-juego-de-pies-paso-lateral-historia.jpg | 18157606096545719 |
 | 2026-12-15 | Reglamento: «3 mitos del reglamento» (saque cruzado solo en dobles, mano de la paleta, borde vs. costado) | 2026-12/reglamento-3-mitos-historia.jpg | 18198514636403296 |
 | 2026-12-16 | Táctica avanzada: «Abre el ángulo, ataca el lado libre» (diagonal abierta, esperar la bola cruzada, contrapié) | 2026-12/tactica-abrir-angulo-lado-libre-v4-historia.jpg | 18135125098831931 |
+| 2026-12-17 | Encuesta: «¿Derecha o revés?» (con qué golpe defines el punto; respuesta por DM) | 2026-12/encuesta-derecha-o-reves-historia.jpg | 17971153431239457 |
