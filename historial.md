@@ -11,3 +11,4 @@
 | 2026-12-15 | Reglamento: «3 mitos del reglamento» (saque cruzado solo en dobles, mano de la paleta, borde vs. costado) | 2026-12/reglamento-3-mitos-historia.jpg | 18198514636403296 |
 | 2026-12-16 | Táctica avanzada: «Abre el ángulo, ataca el lado libre» (diagonal abierta, esperar la bola cruzada, contrapié) | 2026-12/tactica-abrir-angulo-lado-libre-v4-historia.jpg | 18135125098831931 |
 | 2026-12-17 | Encuesta: «¿Derecha o revés?» (con qué golpe defines el punto; respuesta por DM) | 2026-12/encuesta-derecha-o-reves-historia.jpg | 17971153431239457 |
+| 2026-12-18 | Reto en casa: «La pelota que vuelve» (efecto cortado: paleta abierta, rozar abajo, que bote y retroceda; nivel mesa) | 2026-12/reto-pelota-que-vuelve-efecto-cortado-historia.jpg | 17925391887549616 |
