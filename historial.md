@@ -12,3 +12,4 @@
 | 2026-12-16 | Táctica avanzada: «Abre el ángulo, ataca el lado libre» (diagonal abierta, esperar la bola cruzada, contrapié) | 2026-12/tactica-abrir-angulo-lado-libre-v4-historia.jpg | 18135125098831931 |
 | 2026-12-17 | Encuesta: «¿Derecha o revés?» (con qué golpe defines el punto; respuesta por DM) | 2026-12/encuesta-derecha-o-reves-historia.jpg | 17971153431239457 |
 | 2026-12-18 | Reto en casa: «La pelota que vuelve» (efecto cortado: paleta abierta, rozar abajo, que bote y retroceda; nivel mesa) | 2026-12/reto-pelota-que-vuelve-efecto-cortado-historia.jpg | 17925391887549616 |
+| 2026-12-19 | Curiosidad/historia: «De la sobremesa a los Juegos Olímpicos» (línea de tiempo: libros como red, marca Ping-Pong, ITTF 1926, goma con esponja, Seúl 1988) | 2026-12/historia-sobremesa-a-juegos-olimpicos-historia.jpg | 17931715140444978 |
