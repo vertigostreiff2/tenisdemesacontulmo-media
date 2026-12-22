@@ -13,3 +13,4 @@
 | 2026-12-17 | Encuesta: «¿Derecha o revés?» (con qué golpe defines el punto; respuesta por DM) | 2026-12/encuesta-derecha-o-reves-historia.jpg | 17971153431239457 |
 | 2026-12-18 | Reto en casa: «La pelota que vuelve» (efecto cortado: paleta abierta, rozar abajo, que bote y retroceda; nivel mesa) | 2026-12/reto-pelota-que-vuelve-efecto-cortado-historia.jpg | 17925391887549616 |
 | 2026-12-19 | Curiosidad/historia: «De la sobremesa a los Juegos Olímpicos» (línea de tiempo: libros como red, marca Ping-Pong, ITTF 1926, goma con esponja, Seúl 1988) | 2026-12/historia-sobremesa-a-juegos-olimpicos-historia.jpg | 17931715140444978 |
+| 2026-12-22 | Técnica: «Topspin de derecha en 4 claves» (posición lateral, preparar bajo la bola, rozar delante del cuerpo en lo alto del bote, transferir el peso; cierre: sombra en verano). Preparada el 21/12, publicada el 22/12 | 2026-12/tecnica-topspin-derecha-4-claves-historia.jpg | 18121096628121961 |
